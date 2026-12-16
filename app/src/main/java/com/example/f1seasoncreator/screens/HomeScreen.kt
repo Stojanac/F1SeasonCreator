@@ -43,7 +43,7 @@ fun HomeScreen(
 
         Text(
             text = "CREATE YOUR OWN FORMULA 1 SEASON",
-            fontSize = 12.sp,
+            fontSize = 15.sp,
             color = Color(0xFFAAAAAA)
         )
 
