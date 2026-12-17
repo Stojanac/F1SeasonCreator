@@ -1,7 +1,6 @@
 package com.example.f1seasoncreator
 
 import androidx.compose.runtime.Composable
-import androidx.navigation.NavController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
@@ -11,7 +10,7 @@ import com.example.f1seasoncreator.screens.MySeasonsScreen
 import com.example.f1seasoncreator.screens.TeamsScreen
 
 @Composable
-fun AppNavigation() {
+fun AppNavigation(darkTheme: Boolean, onThemeChange: (Boolean) -> Unit) {
     val navController = rememberNavController()
 
     NavHost(
@@ -28,7 +27,9 @@ fun AppNavigation() {
                 },
                 onMySeasons = {
                     navController.navigate("mySeasons")
-                }
+                },
+                darkTheme = darkTheme,
+                onThemeChange = onThemeChange
             )
         }
 
